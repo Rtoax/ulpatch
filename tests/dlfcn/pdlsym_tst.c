@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-or-later
-/* Copyright (C) 2022-2026 Rong Tao */
+/* Copyright (C) 2022-2026 Rong Tao. All rights reserved. */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
