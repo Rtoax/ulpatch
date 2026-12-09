@@ -1,0 +1,19 @@
+#!/bin/bash
+set -e
+
+readonly GIT_TOPDIR=$(git rev-parse --show-toplevel 2>/dev/null || :)
+
+TEST_LINUX=${GIT_TOPDIR}/../test-linux
+if [[ ! -d ${TEST_LINUX} ]]; then
+	TEST_LINUX=${GIT_TOPDIR}/../tst-linux
+fi
+if [[ ! -d ${TEST_LINUX} ]]; then
+	TEST_LINUX=${HOME}/Git/test-linux
+fi
+
+if [[ ! -d ${TEST_LINUX} ]]; then
+	echo >&2 "ERROR: not found test-linux in anywhere!!!!!!!!"
+	exit 1
+fi
+
+${TEST_LINUX}/scripts/git/hooks/prepare-commit-msg "${@}"
