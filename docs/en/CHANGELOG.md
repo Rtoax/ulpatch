@@ -17,6 +17,7 @@ and this project adheres to
 - add AGENTS.md;
 - add .clang-format from linux;
 #### Changed
+- git/hooks: use test-linux's hooks;
 - 2026: update copyright;
 #### Deprecated
 #### Removed

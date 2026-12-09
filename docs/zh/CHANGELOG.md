@@ -17,6 +17,7 @@
 - 添加 AGENTS.md；
 - 从linux社区代码仓库添加.clang-format；
 #### 更改
+- 使用 test-linux 的 git hooks;
 - 更新Copyright 2026；
 #### 弃用
 #### 移除
